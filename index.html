@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#102a43"><meta name="description" content="GNM study topics, chapter notes, MCQ practice, mock tests, books and progress tracking."><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg?v=2" type="image/svg+xml">
 <title>RUCHI GNM Nursing App</title>
+<link rel="stylesheet" href="./ruchi2.css?v=2">
 <style>
 :root{--navy:#12365b;--blue:#1976d2;--light:#edf5ff;--bg:#f5f8fc;--white:#fff;--text:#203047;--muted:#66788c;--green:#16845b;--red:#c93b3b;--line:#dce5ef;--shadow:0 8px 28px #173b6010}
 *{box-sizing:border-box}
@@ -578,6 +579,7 @@ body.ruchi-ai-standalone .ruchi-ai-footnote{color:var(--muted);font-size:9px;tex
  <button onclick="show('planner',this)"><span class="ico" aria-hidden="true">▦</span><span>Study Plan</span></button>
  <button onclick="show('focus',this)"><span class="ico" aria-hidden="true">◷</span><span>Focus Room</span></button>
  <button onclick="show('tools',this)"><span class="ico" aria-hidden="true">▦</span><span>Student Toolkit</span></button>
+ <button onclick="show('ecosystem',this)"><span class="ico" aria-hidden="true">✦</span><span>RUCHI 2.0</span></button>
  <button onclick="show('add',this)"><span class="ico" aria-hidden="true">＋</span><span>Add</span></button>
  <button onclick="show('security',this)"><span class="ico" aria-hidden="true">♙</span><span>🔐 Security</span></button>
 </nav></div>
@@ -591,7 +593,7 @@ body.ruchi-ai-standalone .ruchi-ai-footnote{color:var(--muted);font-size:9px;tex
  <button type="button" onclick="toggleMoreMenu()"><span class="nav-icon">•••</span><span>More</span></button>
 </nav>
 <div class="ruchi-more-menu" id="ruchiMoreMenu" aria-label="More nursing sections">
- <button type="button" onclick="go('reader')">📖 Chapters</button><button type="button" onclick="go('books')">📚 Books</button><button type="button" onclick="go('flashcards')">🃏 Flashcards</button><button type="button" onclick="go('exam')">📝 Mock Test</button><button type="button" onclick="go('clinical')">🩺 Clinical</button><button type="button" onclick="go('viva')">🎤 Viva</button><button type="button" onclick="go('progress')">📊 Progress</button><button type="button" onclick="go('planner')">🗓️ Planner</button><button type="button" onclick="go('focus')">⏱️ Focus Room</button><button type="button" onclick="go('tools')">🧰 Student Toolkit</button><button type="button" onclick="go('add')">＋ Add MCQ</button><button type="button" onclick="go('security')">🔐 Security</button>
+ <button type="button" onclick="go('reader')">📖 Chapters</button><button type="button" onclick="go('books')">📚 Books</button><button type="button" onclick="go('flashcards')">🃏 Flashcards</button><button type="button" onclick="go('exam')">📝 Mock Test</button><button type="button" onclick="go('clinical')">🩺 Clinical</button><button type="button" onclick="go('viva')">🎤 Viva</button><button type="button" onclick="go('progress')">📊 Progress</button><button type="button" onclick="go('planner')">🗓️ Planner</button><button type="button" onclick="go('focus')">⏱️ Focus Room</button> <button type="button" onclick="go('tools')">🧰 Student Toolkit</button><button type="button" onclick="go('ecosystem')">✦ RUCHI 2.0</button><button type="button" onclick="go('add')">＋ Add MCQ</button><button type="button" onclick="go('security')">🔐 Security</button>
 </div>
 <main class="workspace">
 <header class="topbar">
@@ -640,6 +642,12 @@ body.ruchi-ai-standalone .ruchi-ai-footnote{color:var(--muted);font-size:9px;tex
   </div>
   <p id="dashStudyNudge" class="tool-muted" aria-live="polite">Log a study session to start building your snapshot.</p>
  </div>
+  <div class="card" id="smartMission">
+   <div class="ref-quick-head"><h3>🎯 Today's Smart Mission</h3><span id="smartMissionTime" class="tool-muted">15 min</span></div>
+   <p id="smartMissionSubtitle" class="tool-muted">A focused revision plan generated from your saved progress.</p>
+   <div id="smartMissionTasks" class="tool-list"></div>
+   <button id="smartMissionAction" type="button" onclick="startSmartMission()">Start Smart Mission</button>
+  </div>
  <div class="ref-stats">
   <div><strong id="totalQ">0</strong><small>Questions attempted</small></div><div><strong id="accuracy">0%</strong><small>Accuracy</small></div><div><strong id="completed">0</strong><small>Topics completed</small></div>
  </div>
@@ -767,6 +775,35 @@ infection-control policies and supervisor's instructions during actual patient c
 <p class="small">Date, subject aur topic add karo. Plan isi device par save rahega.</p>
 <div class="card"><label for="planDate">Study date</label><input id="planDate" type="date"><label for="planSubject">Subject</label><input id="planSubject" placeholder="e.g. Nursing Foundations"><label for="planTopic">Topic</label><input id="planTopic" placeholder="e.g. Hand hygiene"><button onclick="addPlanTask()">Add to plan</button></div>
 <div id="studyPlanList"></div>
+</section>
+
+<section id="ecosystem" class="section ruchi2-section">
+ <div class="ruchi2-hero">
+  <div>
+   <span class="ruchi2-kicker">NEXT-GENERATION LEARNING OS</span>
+   <h2>RUCHI 2.0 <span>Intelligence Ecosystem</span></h2>
+   <p>Learn smarter with 50 connected nursing experiences across AI, simulation, knowledge, practicals and analytics.</p>
+  </div>
+  <div class="ruchi2-score-card">
+   <small>STUDENT INTELLIGENCE</small>
+   <strong id="ruchi2GlobalScore">0</strong>
+   <span id="ruchi2LevelLabel">Starter profile</span>
+  </div>
+ </div>
+ <div class="ruchi2-universal">
+  <span aria-hidden="true">⌕</span>
+  <input id="ruchi2UniversalSearch" type="search" placeholder="Search all RUCHI features, topics and saved content..." autocomplete="off">
+  <button type="button" onclick="ruchi2.clearSearch()">Clear</button>
+ </div>
+ <div id="ruchi2SearchResults" class="ruchi2-search-results" aria-live="polite"></div>
+ <div class="ruchi2-layout">
+  <nav id="ruchi2ModuleNav" class="ruchi2-module-nav" aria-label="RUCHI 2.0 modules"></nav>
+  <div class="ruchi2-workspace">
+   <div id="ruchi2ModuleHeader" class="ruchi2-module-header"></div>
+   <div id="ruchi2FeatureGrid" class="ruchi2-feature-grid"></div>
+   <div id="ruchi2Workbench" class="ruchi2-workbench" aria-live="polite"></div>
+  </div>
+ </div>
 </section>
 
 <section id="ai-hub" class="section">
@@ -1219,7 +1256,7 @@ infection-control policies and supervisor's instructions during actual patient c
   <div class="tool-form" style="margin-top:8px"><button type="button" onclick="startReadAloud()">▶ Read aloud</button><button type="button" class="secondary" onclick="pauseReadAloud()">Pause</button><button type="button" class="secondary" onclick="resumeReadAloud()">Resume</button><button type="button" class="secondary" onclick="stopReadAloud()">Stop</button></div>
   <p id="readAloudStatus" class="tool-muted" aria-live="polite">Ready when you are.</p>
  </div>
- <div class="card">
+ <div class="card" id="spacedRevisionCard">
   <h3>🗓️ Spaced Revision Scheduler</h3>
   <p class="tool-muted">Plan repeat revisions at gradually increasing intervals: 1, 3, 7, 14 and 30 days. This is a study reminder, not an automatic notification.</p>
   <div class="tool-form"><input id="spacedSubject" placeholder="Subject"><input id="spacedTopic" placeholder="Topic to revise"><button class="full" type="button" onclick="addSpacedRevision()">＋ Schedule topic</button></div>
@@ -1460,7 +1497,7 @@ function show(id,btn){
  document.querySelectorAll(".nav button,.krx-mobile-nav button").forEach(x=>{x.classList.remove("selected","active")});
  if(btn){btn.classList.add("selected","active");}
  const menu=document.getElementById("ruchiMoreMenu");if(menu)menu.classList.remove("open");
- const title=document.getElementById("pageTitle");if(title){const label=({ "ai-hub":"RUCHI AI Study Hub",home:"Dashboard",library:"Study Library",reader:"Chapter Reader",books:"Bookshelf",mcq:"MCQ Practice",flashcards:"Flashcards",exam:"Mock Test",notes:"My Notes",clinical:"Clinical Learning",viva:"Viva Practice",progress:"Progress",planner:"Study Plan",add:"Add Study Content",focus:"Focus Room",tools:"Student Toolkit",security:"Privacy & Security"})[id]||"RUCHI GNM";title.textContent=label;}
+ const title=document.getElementById("pageTitle");if(title){const label=({ "ai-hub":"RUCHI AI Study Hub",ecosystem:"RUCHI 2.0 Ecosystem",home:"Dashboard",library:"Study Library",reader:"Chapter Reader",books:"Bookshelf",mcq:"MCQ Practice",flashcards:"Flashcards",exam:"Mock Test",notes:"My Notes",clinical:"Clinical Learning",viva:"Viva Practice",progress:"Progress",planner:"Study Plan",add:"Add Study Content",focus:"Focus Room",tools:"Student Toolkit",security:"Privacy & Security"})[id]||"RUCHI GNM";title.textContent=label;}
  refreshStats();
  if(id==="library")renderLibrary();
  if(id==="notes")renderNotes();
@@ -1508,8 +1545,45 @@ function renderPersonalStudyDashboard(){
  el("dashStudyNudge").textContent=nudge;
 }
 
+function renderSmartMission(){
+ const today=localDateKey();
+ const dueSpaced=spacedRevisions.filter(x=>String(x.due||"")<=today);
+ const todayPlan=studyPlan.filter(x=>x.date===today&&!x.done);
+ const pendingTasks=studentTasks.filter(x=>!x.done);
+ const tasks=[];
+ if(dueSpaced.length)tasks.push({icon:"🔁",title:dueSpaced.length+" spaced revision"+(dueSpaced.length===1?"":"s")+" due",detail:dueSpaced.slice(0,2).map(x=>x.topic).join(" · "),priority:"spaced"});
+ if(wrong.length)tasks.push({icon:"🧠",title:wrong.length+" weak MCQ"+(wrong.length===1?"":"s")+" to revise",detail:"Review explanations and correct the mistake",priority:"wrong"});
+ if(todayPlan.length)tasks.push({icon:"🗓️",title:todayPlan.length+" topic"+(todayPlan.length===1?"":"s")+" planned for today",detail:todayPlan.slice(0,2).map(x=>x.topic).join(" · "),priority:"plan"});
+ if(pendingTasks.length&&!tasks.length)tasks.push({icon:"✅",title:pendingTasks.length+" assignment"+(pendingTasks.length===1?"":"s")+" pending",detail:pendingTasks.slice(0,2).map(x=>x.title||x.task||"Task").join(" · "),priority:"tasks"});
+
+ const list=document.getElementById("smartMissionTasks");
+ if(!list)return;
+ if(!tasks.length){
+  tasks.push({icon:"✨",title:"Build a fresh study streak",detail:"Complete one topic or answer 10 MCQs",priority:"mcq"});
+ }
+ list.innerHTML=tasks.slice(0,3).map((x,i)=>'<div class="dictionary-result"><b>'+x.icon+" "+escapeHTML(x.title)+'</b><p class="tool-muted">'+escapeHTML(x.detail)+'</p></div>').join("");
+ document.getElementById("smartMissionTime").textContent=(tasks.length*5)+" min";
+ document.getElementById("smartMissionSubtitle").textContent=tasks.length===1&&tasks[0].priority==="mcq"
+  ?"No overdue work is saved. Start a quick practice streak."
+  :"A focused plan built from your latest saved study data.";
+ document.getElementById("smartMission").dataset.priority=tasks[0].priority;
+}
+function startSmartMission(){
+ const priority=document.getElementById("smartMission")?.dataset.priority||"mcq";
+ if(priority==="wrong"){openWeakRevision();return}
+ if(priority==="spaced"){
+  go("tools");
+  setTimeout(()=>document.getElementById("spacedRevisionCard")?.scrollIntoView({behavior:"smooth",block:"start"}),120);
+  return;
+ }
+ if(priority==="plan"){go("planner");return}
+ if(priority==="tasks"){go("tools");return}
+ go("mcq");
+}
+
 function refreshStats(){
  renderPersonalStudyDashboard();
+ renderSmartMission();
  document.getElementById("totalQ").textContent=attempts.length;
  const right=attempts.filter(a=>a.ok).length;
  document.getElementById("accuracy").textContent=attempts.length?Math.round(right/attempts.length*100)+"%":"0%";
@@ -3105,5 +3179,6 @@ loadRuchiAIPreferences();
 
 
 </script>
+<script src="./ruchi2.js?v=2"></script>
 </body>
 </html>
