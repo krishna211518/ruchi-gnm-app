@@ -1,6 +1,7 @@
 (function(){
 "use strict";
 function mount(){
+ document.body.classList.add("ruchi-v3-theme");
  const home=document.getElementById("home");
  if(!home||document.getElementById("ruchi3-command"))return;
  const old=document.getElementById("ruchi2HomeLaunch");
@@ -11,6 +12,38 @@ function mount(){
  panel.innerHTML=`
  <style>
  #ruchi3-command{margin:14px 0 24px;color:#eef7ff}
+
+ body.ruchi-v3-theme{--bg:#071426;--white:#10243d;--text:#eaf4ff;--muted:#a8bdd7;--line:rgba(132,177,224,.22);--light:#152d4b;--blue:#35c9ed;--navy:#102b49;--shadow:0 16px 42px rgba(0,0,0,.28);background:radial-gradient(ellipse at 76% 0%,rgba(22,116,171,.22),transparent 38%),#071426;color:#eaf4ff}
+ body.ruchi-v3-theme .sidebar{background:linear-gradient(180deg,#091a30,#0c203a 65%,#0a192d);border-right:1px solid rgba(111,173,226,.2);box-shadow:8px 0 35px rgba(0,0,0,.16)}
+ body.ruchi-v3-theme .brand strong{color:#f2f8ff}body.ruchi-v3-theme .brand small,body.ruchi-v3-theme .nav-label{color:#8caacb}
+ body.ruchi-v3-theme .brand-mark{background:linear-gradient(140deg,#0e3158,#19bddd);box-shadow:0 0 26px rgba(34,203,239,.24)}
+ body.ruchi-v3-theme .nav button{color:#c3d5eb!important;border-color:transparent!important}
+ body.ruchi-v3-theme .nav button:hover,body.ruchi-v3-theme .nav button.selected{background:rgba(54,139,195,.18)!important;color:#fff!important;border-color:rgba(82,218,245,.26)!important}
+ body.ruchi-v3-theme .nav button.selected{box-shadow:inset 3px 0 #42dff4!important}
+ body.ruchi-v3-theme .side-bottom,body.ruchi-v3-theme .connection-label{color:#8fb4d7}
+ body.ruchi-v3-theme .workspace{background:transparent}
+ body.ruchi-v3-theme .workspace>header.topbar{background:linear-gradient(110deg,rgba(11,34,59,.98),rgba(17,67,105,.94));border-bottom:1px solid rgba(99,179,224,.16)}
+ body.ruchi-v3-theme .topbar h1,body.ruchi-v3-theme .section>h2{color:#f1f7ff}
+ body.ruchi-v3-theme .topbar .eyebrow{color:#50e3fa}
+ body.ruchi-v3-theme .top-actions #connectionStatus{color:#a8e9d4}
+ body.ruchi-v3-theme .container{background:transparent}
+ body.ruchi-v3-theme .card,body.ruchi-v3-theme .item,body.ruchi-v3-theme .stat{background:linear-gradient(145deg,rgba(19,48,79,.92),rgba(10,27,49,.96))!important;border:1px solid rgba(127,174,220,.22)!important;color:#eaf4ff;box-shadow:0 14px 38px rgba(0,0,0,.2)}
+ body.ruchi-v3-theme .card p,body.ruchi-v3-theme .item p,body.ruchi-v3-theme .small,body.ruchi-v3-theme .tool-muted{color:#a9bfd9}
+ body.ruchi-v3-theme input,body.ruchi-v3-theme select,body.ruchi-v3-theme textarea{background:#0b1c32!important;border:1px solid rgba(128,176,222,.28)!important;color:#edf7ff!important}
+ body.ruchi-v3-theme input::placeholder,body.ruchi-v3-theme textarea::placeholder{color:#819bb9}
+ body.ruchi-v3-theme button.secondary{background:#173656!important;border-color:rgba(126,179,229,.25)!important;color:#eaf6ff!important}
+ body.ruchi-v3-theme .tabs{background:rgba(9,27,48,.9);border-color:rgba(126,179,229,.2)}
+ body.ruchi-v3-theme .tabs button{color:#c6d8ee}
+ body.ruchi-v3-theme .tabs button.selected{background:linear-gradient(110deg,#12618a,#287fe0)}
+ body.ruchi-v3-theme .option{background:#142d4a!important;border-color:rgba(126,179,229,.25)!important;color:#edf7ff!important}
+ body.ruchi-v3-theme .result{background:#122d4a!important;border-color:rgba(126,179,229,.25)!important;color:#edf7ff}
+ body.ruchi-v3-theme .progress{background:#203955}
+ body.ruchi-v3-theme footer{color:#8caacb}
+ body.ruchi-v3-theme .krx-mobile-nav{background:rgba(7,19,36,.84)!important;border-color:rgba(91,209,242,.28)!important}
+ body.ruchi-v3-theme .ruchi-more-menu{background:#0e2340;border-color:rgba(127,179,225,.24)}
+ body.ruchi-v3-theme .ruchi-more-menu button{color:#eaf4ff}
+ @media(max-width:700px){body.ruchi-v3-theme .workspace>header.topbar{background:linear-gradient(110deg,#0b223b,#124b75);}}
+
  #ruchi3-command .r3-hero{position:relative;overflow:hidden;padding:clamp(20px,4vw,34px);border:1px solid rgba(81,224,255,.38);border-radius:24px;background:radial-gradient(circle at 88% 20%,rgba(27,210,255,.22),transparent 28%),linear-gradient(125deg,#102b4c,#111735 70%,#17234d);box-shadow:0 18px 50px rgba(0,0,0,.22)}
  #ruchi3-command .r3-kicker{font-size:11px;letter-spacing:3px;font-weight:800;color:#58e8ff}
  #ruchi3-command h2{font-size:clamp(25px,4vw,38px);margin:12px 0 8px;color:#fff}
