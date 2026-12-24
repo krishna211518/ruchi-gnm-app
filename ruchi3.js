@@ -69,7 +69,7 @@ function mount(){
   <h2>Your Nursing Learning Command Center</h2>
   <p class="r3-sub">Study, practise, revise and track your progress from one place. Your existing notes, study records and learning sections remain available.</p>
   <div class="r3-actions">
-   <button class="r3-primary" type="button" onclick="show('ecosystem',this)">Explore 50 Learning Tools ↗</button>
+   <button class="r3-primary" type="button" onclick="show('ecosystem',this)">Explore Nursing Tools ↗</button>
    <button class="r3-secondary" type="button" onclick="go('planner')">Open My Study Plan</button>
   </div>
  </div>
@@ -86,7 +86,7 @@ function mount(){
   <button class="r3-tile" type="button" onclick="go('notes')"><span class="r3-icon">🗒️</span><strong>My Notes</strong><small>Open your personal study notes</small></button>
   <button class="r3-tile" type="button" onclick="go('focus')"><span class="r3-icon">⏱️</span><strong>Focus Room</strong><small>Study sessions and focus timer</small></button>
  </div>
- <p class="r3-note">Version 3.0 dashboard refresh. Advanced learning tools are being developed in stages; clinical scenarios are for education and supervised practice only.</p>
+ <p class="r3-note">Version 3.0 dashboard refresh. Focused learning tools are designed around nursing study, revision and supervised educational practice.</p>
  `;
  home.insertBefore(panel,home.firstChild);
 }
