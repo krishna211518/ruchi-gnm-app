@@ -2,26 +2,26 @@
 "use strict";
 const LS="ruchi_2_profile";
 const modules=[
- {id:"ai",icon:"✦",name:"AI Intelligence",count:"5 experiences",features:[
-  ["mentor","RUCHI AI Mentor","AI tutor for nursing concepts","🤖"],["socratic","Socratic Learning AI","Guided questions instead of direct answers","◉"],["connections","Concept Connection AI","Map relationships between concepts","⌁"],["doubts","AI Doubt Detector","Find weak and repeated concepts","◎"],["levels","Smart Explanation Engine","Beginner to advanced explanations","↗"]]},
- {id:"hospital",icon:"＋",name:"Virtual Hospital",count:"5 simulators",features:[
-  ["tour","Virtual Hospital Tour","Explore departments and care pathways","⌂"],["patient","Virtual Patient Interaction","Practise history-taking and empathy","◌"],["ward","Ward Management Simulator","Prioritize patients and nursing workflow","▦"],["shift","Nursing Shift Simulator","Complete a timed shift safely","◷"],["emergency","Emergency Decision Simulator","Reason through fictional emergencies","⚠"]]},
+ {id:"ai",icon:"✦",name:"AI Intelligence",count:"2 experiences",features:[
+  ["mentor","RUCHI AI Mentor","AI tutor for nursing concepts","🤖"],["levels","Smart Explanation Engine","Beginner to advanced explanations","↗"]]},
+ {id:"hospital",icon:"＋",name:"Virtual Hospital",count:"4 simulators",features:[
+  ["patient","Virtual Patient Interaction","Practise history-taking and empathy","◌"],["ward","Ward Management Simulator","Prioritize patients and nursing workflow","▦"],["shift","Nursing Shift Simulator","Complete a timed shift safely","◷"],["emergency","Emergency Decision Simulator","Reason through fictional emergencies","⚠"]]},
  {id:"knowledge",icon:"⌬",name:"Knowledge Studio",count:"5 learning tools",features:[
   ["disease","Disease Relationship Map","Connect disease, symptoms and risks","◎"],["body","Human Body 3D Explorer","Explore systems and organs","◉"],["terms","Medical Terminology Decoder","Decode terms in three modes","Aa"],["lab","Lab Report Learning Studio","Interpret educational lab values","▥"],["abbreviations","Medical Abbreviation Universe","Search nursing abbreviations","ABC"]]},
  {id:"practical",icon:"◈",name:"Practical Intelligence",count:"5 practice labs",features:[
   ["procedures","Procedure Logic Builder","Understand purpose behind each step","⚙"],["observation","Clinical Observation Trainer","Identify findings from fictional cases","◉"],["communication","Patient Communication Lab","Improve empathy and conversation","◌"],["documentation","Documentation Practice Studio","Create structured nursing records","▤"],["safety","Patient Safety Challenge","Identify and prevent clinical risks","✓"]]},
- {id:"smart",icon:"⌁",name:"Smart Learning",count:"5 adaptive tools",features:[
-  ["graph","Knowledge Graph","Explore interconnected syllabus nodes","⌬"],["adaptive","Adaptive Learning Path","Build a personalized sequence","↗"],["heatmap","Topic Difficulty Heatmap","Visualize strength and weak areas","▦"],["dna","Learning DNA Profile","Identify study habits and preferences","DNA"],["predictor","Smart Revision Predictor","Predict high-value revision topics","◷"]]},
- {id:"creative",icon:"✎",name:"Creative Studio",count:"5 formats",features:[
-  ["podcast","Nursing Podcast Studio","Turn a topic into spoken study content","♪"],["story","AI Story Learning","Convert concepts into memories","✦"],["visual","Visual Concept Generator","Generate an educational concept flow","◫"],["timeline","Animated Learning Timeline","Sequence a biological process","▶"],["dictionary","Interactive Nursing Dictionary","Search visual term definitions","Aa"]]},
+ {id:"smart",icon:"⌁",name:"Smart Learning",count:"4 adaptive tools",features:[
+  ["graph","Knowledge Graph","Explore interconnected syllabus nodes","⌬"],["adaptive","Adaptive Learning Path","Build a personalized sequence","↗"],["heatmap","Topic Difficulty Heatmap","Visualize strength and weak areas","▦"],["predictor","Smart Revision Predictor","Predict high-value revision topics","◷"]]},
+ {id:"creative",icon:"✎",name:"Creative Studio",count:"2 formats",features:[
+  ["podcast","Nursing Podcast Studio","Turn a topic into spoken study content","♪"],["story","AI Story Learning","Convert concepts into memories","✦"],]},
  {id:"career",icon:"♙",name:"Professional Academy",count:"5 development tools",features:[
   ["career","Nursing Career Navigator","Explore roles and progression","↑"],["ethics","Professional Ethics Lab","Solve ethical care scenarios","⚖"],["academy","Communication Skills Academy","Practise professional dialogue","◉"],["departments","Hospital Department Explorer","Learn departments and roles","＋"],["research","Nursing Research Explorer","Study evidence-based practice basics","⌕"]]},
- {id:"analytics",icon:"▥",name:"Student Analytics",count:"5 indicators",features:[
-  ["score","Student Intelligence Score","Transparent progress composite","◎"],["analytics","Learning Time Analytics","Analyze study time and consistency","▥"],["cognitive","Cognitive Load Monitor","Track fatigue and perceived difficulty","◷"],["achievements","Achievement Portfolio","Keep a learning milestone record","★"],["history","Personal Learning Timeline","View chronological learning history","↻"]]},
- {id:"world",icon:"◆",name:"Interactive World",count:"5 challenges",features:[
-  ["escape","Nursing Escape Room","Solve puzzles to unlock levels","◆"],["mystery","Medical Mystery Lab","Analyze fictional patient clues","◉"],["puzzle","Anatomy Puzzle World","Rebuild systems and structures","▦"],["debate","Nursing Debate Arena","Practice arguments and reasoning","⚖"],["battle","Knowledge Battle Room","Run timed solo knowledge rounds","⚡"]]},
- {id:"platform",icon:"∞",name:"Next-Gen Platform",count:"5 capabilities",features:[
-  ["vault","Offline AI Knowledge Vault","Keep verified local learning content","▣"],["search","Universal Nursing Search","Search the full application","⌕"],["language","Multilingual Nursing Mode","Switch Hindi, English or Hinglish","अ"],["recommend","Smart Content Recommendation","Get relevant next-study resources","✦"],["twin","RUCHI Digital Twin","Represent progress as a live profile","◎"]]}
+ {id:"analytics",icon:"▥",name:"Student Analytics",count:"3 indicators",features:[
+  ["analytics","Learning Time Analytics","Analyze study time and consistency","▥"],["achievements","Achievement Portfolio","Keep a learning milestone record","★"],["history","Personal Learning Timeline","View chronological learning history","↻"]]},
+ {id:"world",icon:"◆",name:"Interactive World",count:"1 challenge",features:[
+  ["puzzle","Anatomy Puzzle World","Rebuild systems and structures","▦"],]},
+ {id:"platform",icon:"∞",name:"Next-Gen Platform",count:"4 capabilities",features:[
+  ["vault","Offline AI Knowledge Vault","Keep verified local learning content","▣"],["search","Universal Nursing Search","Search the full application","⌕"],["language","Multilingual Nursing Mode","Switch Hindi, English or Hinglish","अ"],["recommend","Smart Content Recommendation","Get relevant next-study resources","✦"],]}
 ];
 let activeModule="ai";
 
