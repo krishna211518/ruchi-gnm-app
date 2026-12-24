@@ -61,8 +61,7 @@ function mount(){
   <div class="r3-breadcrumb">⌂ <span>Overview</span> / <b>Dashboard</b></div>
   <input class="r3-search" type="search" placeholder="Search nursing topics..." aria-label="Search nursing topics" onkeydown="if(event.key==='Enter'){document.getElementById('searchTopic').value=this.value;go('library');renderLibrary()}">
  </div>
- <div class="r3-ticker"><span class="live">● LIVE STUDY HUB</span><span>GNM <strong>Learning</strong></span><span>Practice <strong>MCQs</strong></span><span>Revision <strong>Flashcards</strong></span><span>Clinical <strong>Skills</strong></span><span>AI <strong>Study Mentor</strong></span></div>
- <div class="r3-intro"><div><div class="r3-kicker">RUCHI GNM • PERSONAL LEARNING SPACE</div><h2>Welcome back, Future Nurse</h2><p class="r3-sub">Your nursing study workspace. Pick up where you left off, practise key concepts and keep your learning on track.</p></div><button class="r3-primary" type="button" onclick="go('ai-hub')">✦ Open AI Assistant</button></div>
+ <div class="r3-intro"><div><div class="r3-kicker">RUCHI GNM • PERSONAL LEARNING SPACE</div><h2>Your nursing journey, organised</h2><p class="r3-sub">A focused space to study, practise clinical knowledge and prepare confidently for your GNM assessments.</p></div><button class="r3-primary" type="button" onclick="go('ai-hub')">✦ Open AI Assistant</button></div>
  <div class="r3-section-head"><h3>Learning overview</h3><span>Your saved study activity</span></div>
  <div class="r3-stats">
   <div class="r3-stat"><small>Questions attempted</small><strong id="totalQ">0</strong><small>From your practice sessions</small></div>
