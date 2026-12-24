@@ -692,6 +692,25 @@ footer{color:#858b98!important}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 
+<style id="ruchi-no-sidebar">
+/* Remove the full-height left dashboard; retain all destinations in a top navigation rail. */
+.app{display:block!important;grid-template-columns:minmax(0,1fr)!important;min-height:100vh!important}
+.sidebar{display:contents!important}
+.sidebar>.brand,.sidebar>.side-bottom{display:none!important}
+.sidebar>div:nth-child(2){display:block!important;position:sticky!important;top:0!important;z-index:80!important;width:100%!important;height:auto!important;padding:9px 18px!important;margin:0!important;background:rgba(15,16,20,.96)!important;border-bottom:1px solid #292d36!important;backdrop-filter:blur(18px)!important}
+.sidebar .nav-label{display:none!important}
+.sidebar .nav{display:flex!important;flex-direction:row!important;align-items:center!important;gap:7px!important;overflow-x:auto!important;overflow-y:hidden!important;white-space:nowrap!important;scrollbar-width:thin!important;padding:0 0 3px!important}
+.sidebar .nav button{display:inline-flex!important;flex:0 0 auto!important;width:auto!important;min-height:39px!important;padding:8px 12px!important;border:1px solid transparent!important;border-radius:10px!important;font-size:12px!important}
+.sidebar .nav button.selected{box-shadow:inset 0 -2px #d4d7de!important}
+.workspace{width:100%!important;max-width:none!important;margin:0!important;min-width:0!important}
+.workspace>header{padding-top:20px!important}
+.krx-mobile-nav{display:none!important}
+@media(max-width:760px){
+ .sidebar>div:nth-child(2){display:none!important}
+ .krx-mobile-nav{display:flex!important}
+ .workspace>header{padding-top:16px!important}
+}
+</style>
 </head>
 <body>
 <div class="app">
