@@ -6,6 +6,8 @@ function mount(){
  if(!home||document.getElementById("ruchi3-command"))return;
  const old=document.getElementById("ruchi2HomeLaunch");
  if(old)old.style.display="none";
+ const legacy=home.querySelector(".ref-dashboard");
+ if(legacy)legacy.style.display="none";
  const panel=document.createElement("section");
  panel.id="ruchi3-command";
  panel.setAttribute("aria-label","RUCHI GNM 3.0 command center");
