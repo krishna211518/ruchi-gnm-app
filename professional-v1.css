@@ -1,0 +1,49 @@
+/* RUCHI GNM Professional UI — structural layout, not a colour-only override */
+:root{--ruchi-bg:#0b1013;--ruchi-panel:#121a1e;--ruchi-panel-2:#172126;--ruchi-line:#29383d;--ruchi-text:#edf4f2;--ruchi-muted:#9aa9a7;--ruchi-accent:#9bc8bd;--ruchi-accent-ink:#10201c}
+html,body{min-height:100%;background:var(--ruchi-bg)!important;color:var(--ruchi-text)!important}
+body{background:radial-gradient(ellipse at 78% 0%,rgba(78,133,119,.12),transparent 34%),var(--ruchi-bg)!important}
+.app{display:block!important;min-height:100vh!important;background:transparent!important}
+.sidebar{position:sticky!important;top:0!important;z-index:1000!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:24px!important;width:100%!important;height:auto!important;min-height:72px!important;padding:12px clamp(16px,3vw,44px)!important;box-sizing:border-box!important;background:rgba(13,20,23,.96)!important;border:0!important;border-bottom:1px solid var(--ruchi-line)!important;box-shadow:0 8px 28px rgba(0,0,0,.22)!important;backdrop-filter:blur(18px)!important;overflow:visible!important}
+.sidebar>.brand{display:flex!important;align-items:center!important;flex:0 0 auto!important;gap:10px!important;padding:0!important}
+.sidebar .brand-mark{width:40px!important;height:40px!important;border-radius:12px!important;background:#1d302e!important;border:1px solid #39534d!important;box-shadow:none!important}
+.sidebar .brand strong{color:var(--ruchi-text)!important;letter-spacing:2px!important;font-size:15px!important}
+.sidebar .brand small{color:var(--ruchi-muted)!important;font-size:9px!important;letter-spacing:1.4px!important}
+.sidebar>div:nth-child(2){display:block!important;position:static!important;flex:1 1 auto!important;min-width:0!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important}
+.sidebar .nav-label,.sidebar .side-bottom{display:none!important}
+.sidebar .nav{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-end!important;gap:5px!important;overflow-x:auto!important;overflow-y:hidden!important;white-space:nowrap!important;scrollbar-width:none!important;padding:0!important}
+.sidebar .nav::-webkit-scrollbar{display:none!important}
+.sidebar .nav button{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;flex:0 0 auto!important;width:auto!important;min-height:38px!important;padding:8px 11px!important;border:1px solid transparent!important;border-radius:9px!important;background:transparent!important;color:#b3c0bd!important;font-size:11px!important;box-shadow:none!important}
+.sidebar .nav button .ico{font-size:14px!important}
+.sidebar .nav button:hover,.sidebar .nav button.selected{background:#1b2a2b!important;border-color:#314745!important;color:#f4faf7!important}
+.sidebar .nav button.selected{box-shadow:inset 0 -2px var(--ruchi-accent)!important}
+.container{width:min(100% - 48px,1440px)!important;max-width:1440px!important;margin:0 auto!important;padding:24px 0 60px!important}
+.section{scroll-margin-top:88px}
+#home>.card#ruchi2HomeLaunch{display:none!important}
+.ref-dashboard{max-width:1360px!important;margin:0 auto!important}
+.ref-greeting{position:relative!important;overflow:hidden!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:24px!important;min-height:210px!important;padding:clamp(24px,4vw,42px)!important;border:1px solid #344b49!important;border-radius:22px!important;background:radial-gradient(circle at 86% 18%,rgba(146,196,179,.2),transparent 30%),linear-gradient(118deg,#1b302e,#152126 65%,#121b20)!important;box-shadow:0 18px 45px rgba(0,0,0,.2)!important}
+.ref-greeting h2{max-width:700px!important;margin:12px 0 8px!important;color:#f4f8f6!important;font-size:clamp(30px,4vw,46px)!important;line-height:1.08!important;letter-spacing:-1.7px!important}
+.ref-greeting p{color:#b1c0bb!important;font-size:14px!important}
+.ref-eyebrow{color:#a6cfc1!important;font-size:10px!important;letter-spacing:2px!important;font-weight:800!important}
+.ref-cube{display:grid!important;place-items:center!important;width:88px!important;height:88px!important;flex:0 0 88px!important;border-radius:24px!important;background:rgba(180,220,204,.09)!important;border:1px solid rgba(180,220,204,.25)!important;color:#c4e4d7!important;font-size:38px!important}
+.ref-search{display:flex!important;align-items:center!important;gap:10px!important;max-width:600px!important;margin:22px 0!important;padding:5px 10px!important;border:1px solid var(--ruchi-line)!important;border-radius:12px!important;background:var(--ruchi-panel)!important}
+.ref-search input{min-width:0!important;flex:1!important;background:transparent!important;border:0!important;color:var(--ruchi-text)!important;outline:none!important}
+.ref-shortcuts{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:12px!important;margin:18px 0 28px!important}
+.ref-shortcuts button{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important;min-height:68px!important;padding:14px!important;border:1px solid var(--ruchi-line)!important;border-radius:14px!important;background:linear-gradient(145deg,#172126,#121a1e)!important;color:var(--ruchi-text)!important;text-align:left!important;box-shadow:none!important;transition:transform .18s,border-color .18s!important}
+.ref-shortcuts button:hover{transform:translateY(-2px)!important;border-color:#58766e!important}
+.ref-shortcuts button span{font-size:21px!important}
+.ref-dashboard .ref-grid,.ref-dashboard .ref-tools,.ref-dashboard .ref-modules{gap:14px!important}
+.ref-dashboard .ref-card,.ref-dashboard .ref-module,.ref-dashboard .ref-panel{border:1px solid var(--ruchi-line)!important;border-radius:15px!important;background:linear-gradient(145deg,#172126,#12191d)!important;box-shadow:0 10px 26px rgba(0,0,0,.15)!important}
+button{transition:background .16s,border-color .16s,transform .16s!important}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--ruchi-accent)!important;outline-offset:3px!important}
+.ruchi-ai-shell{max-width:1180px!important;margin:0 auto!important;border:1px solid var(--ruchi-line)!important;border-radius:18px!important;background:#10181c!important;overflow:hidden!important}
+.ruchi-ai-top{padding:20px 22px!important;border-bottom:1px solid var(--ruchi-line)!important;background:#151f23!important}
+.ruchi-ai-modes{padding:12px 18px!important;gap:8px!important;border-bottom:1px solid var(--ruchi-line)!important}
+.ruchi-mode{border:1px solid #30413f!important;border-radius:9px!important;background:#182321!important;color:#c5d3ce!important}
+.ruchi-mode.active{background:#b4d3c6!important;color:#13221d!important;border-color:#b4d3c6!important}
+.ruchi-ai-preferences{padding:12px 18px!important}
+.ruchi-ai-status{color:#9db0a9!important}
+.ruchi-ai-messages{min-height:320px!important;padding:20px!important}
+.ruchi-ai-composer{padding:14px!important;border-top:1px solid var(--ruchi-line)!important;background:#131d21!important}
+@media(max-width:1100px){.sidebar{align-items:flex-start!important;flex-direction:column!important;gap:10px!important;padding:10px 16px!important}.sidebar>div:nth-child(2){width:100%!important}.sidebar .nav{justify-content:flex-start!important}}
+@media(max-width:700px){.sidebar{position:sticky!important;padding:10px 12px!important}.sidebar>.brand{display:none!important}.sidebar .nav{justify-content:flex-start!important}.sidebar .nav button{padding:8px 10px!important}.container{width:calc(100% - 28px)!important;padding:16px 0 80px!important}.ref-greeting{min-height:180px!important;padding:22px!important}.ref-greeting h2{font-size:29px!important}.ref-cube{width:56px!important;height:56px!important;flex-basis:56px!important;font-size:25px!important;border-radius:16px!important}.ref-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}.ref-shortcuts button{min-height:58px!important;padding:11px!important;font-size:12px!important}.ruchi-ai-shell{border-radius:14px!important}.ruchi-ai-modes{overflow-x:auto!important;flex-wrap:nowrap!important}.ruchi-mode{white-space:nowrap!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
