@@ -3357,6 +3357,7 @@ function renderRuchiChatMessages(){
   return '<div class="ruchi-chat-row '+(m.role==="user"?"user":"assistant")+'">'+(m.role==="assistant"?'<div class="ruchi-chat-avatar">🤖</div>':'')+'<div><div class="ruchi-chat-bubble">'+(m.role==="assistant"?formatRuchiMessage(m.content):escapeHTML(m.content).replace(/\n/g,"<br>"))+'</div>'+sources+(m.role==="assistant"?'<button type="button" class="secondary ruchi-copy-answer" onclick="copyRuchiAnswer('+ruchiChatMessages.indexOf(m)+')">Copy answer</button>':'')+'<div class="ruchi-chat-meta">'+(m.role==="user"?"You":"RUCHI AI")+' · '+escapeHTML(m.time||"")+'</div></div></div>';
  }).join("");out.scrollTop=out.scrollHeight;
 }
+function useRuchiPrompt(prompt){const input=document.getElementById("ruchiAssistantQuestion");if(!input)return;input.value=String(prompt||"");input.focus();askRuchiAssistant()}
 function handleRuchiChatKey(event){if(event.key==="Enter"&&!event.shiftKey){event.preventDefault();askRuchiAssistant()}}
 function startNewRuchiChat(focus=true){ruchiChatMessages=[];ruchiActiveChatId=null;renderRuchiChatMessages();const input=document.getElementById("ruchiAssistantQuestion");if(input){input.value="";if(focus)input.focus()}const status=document.getElementById("ruchiAssistantStatus");if(status)status.textContent="New chat started. Your previous chats are in Chat history."}
 function getRuchiLocalAnswer(question){
